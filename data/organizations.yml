@@ -13,9 +13,9 @@
   description: "The Math Society is dedicated to bringing together students and faculty from the School of Mathematics at Carleton. We provide social opportunities for students of all years to form new friendships, and we organize enrichment opportunities that encourage enthusiasm for mathematics. You can look forward to lots of great events."
   website: https://cumathsoc.github.io/
   discord: https://discord.gg/4ttYNMWkVw
-  instagram: 
-  twitter: 
-  facebook: 
+  instagram:
+  twitter:
+  facebook:
   image: images/organizations/mathsoc.jpg
 
 - name: Women in Computer Science
@@ -31,7 +31,9 @@
   description: "CAIS is a cross-disciplinary student organisation that aims to provide individuals with the necessary skills and knowledge to succeed in their professional, personal, or academic journey into data science, artificial intelligence, and machine learning."
   website: https://carletonai.com/
   instagram: https://www.instagram.com/carletonaisociety/?hl=en
-  youtube: https://www.youtube.com/channel/UCWKRnTa68hlHrW6WYCgCNaw/featured
+  youtube: https://www.youtube.com/@carletonai
+  github: https://github.com/carletonai
+  discord: https://discord.gg/gCs3v653de
   twitter: https://twitter.com/aicarleton?lang=en
   linkedin: https://www.linkedin.com/company/carleton-ai/
   facebook: https://www.facebook.com/carletonaisociety/
@@ -118,5 +120,3 @@
   twitter: https://twitter.com/carletonscisoc
   facebook: https://www.facebook.com/CarletonSciSoc/
   image: images/organizations/scisoc.jpg
-
-
