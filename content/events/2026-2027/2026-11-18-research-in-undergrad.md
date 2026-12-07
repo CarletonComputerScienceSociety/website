@@ -14,3 +14,6 @@ location_link: "https://carleton.ca/campus-map/#HP"
 background: "images/orientation2018-min.jpeg"
 publishdate: 2026-11-14
 ---
+Recording Link --> [YouTube](https://www.youtube.com/watch?v=sLuLaRPmUPY&t=1942s)
+
+Slides --> [Google Slides](https://docs.google.com/presentation/d/1H0o-_lg5MOWpi173CJJbjB18Hl9O9DYfLUL-Kiz8Zzs/edit?usp=sharing)
